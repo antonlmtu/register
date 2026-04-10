@@ -99,3 +99,17 @@ phoneInput.addEventListener('input', () => {
     phoneInput.setCustomValidity("");
   }
 });
+
+// ------------------- RÀNG BUỘC CCCD -------------------
+const cccdInput = document.getElementById('cccd');
+if (cccdInput) {
+  cccdInput.addEventListener('input', () => {
+    // CCCD Việt Nam hiện tại bắt buộc phải là 12 chữ số
+    const regex = /^[0-9]{12}$/;
+    if (!regex.test(cccdInput.value)) {
+      cccdInput.setCustomValidity("Số CCCD không hợp lệ (Phải bao gồm đúng 12 chữ số)!");
+    } else {
+      cccdInput.setCustomValidity("");
+    }
+  });
+}

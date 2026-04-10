@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phiếu đăng ký - Thi tuyển sinh ơn gọi Đa Minh</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+  
+  <div class="container">
+    <header class="header">
+    <div class="logo">
+      <img src="./assets/Logo-thinh-vien-01.jpg" alt="Logo Thỉnh viện">
+    </div>
+    <div class="institution-info">
+      <h3>TỈNH DÒNG NỮ VƯƠNG CÁC THÁNH TỬ ĐẠO VIỆT NAM</h3>
+      <h3>THỈNH VIỆN THÁNH GIOAN TÔNG ĐỒ</h3>
+      <address>
+        <p>70/1 Tổ 1, Kp. Bình Đường 3, P. Dĩ An, Tp. Hồ Chí Minh.</p>
+        <p>Điện thoại: 0985188795 | Email: thinhviendaminh@gmail.com</p>
+        <p>Website: <a href="https://www.thinhviendaminh.net" target="_blank">https://www.thinhviendaminh.net</a></p>
+      </address>
+    </div>
+  </header>
+    <h2>Phiếu đăng ký<br>Thi tuyển sinh ơn gọi Đa Minh</h2>
+
+    <form>
+
+      <label>1. Tên Thánh, họ và tên gọi:</label>
+      <input type="text" name="name">
+
+      <label>2. Sinh ngày tháng năm, tại:</label>
+      <div class="inline-inputs">
+        <input type="date" name="dob">
+        <input type="text" placeholder="Nơi sinh">
+      </div>
+
+      <label>3. Thuộc Giáo xứ:</label>
+      <input type="text" name="parish">
+
+      <label>Giáo phận:</label>
+      <input type="text" name="diocese">
+
+      <label>4. Trình độ học vấn (chọn văn bằng cao nhất):</label>
+      <div class="radio-group">
+        <label><input type="radio" name="degree" value="master"> Thạc sĩ</label>
+        <label><input type="radio" name="degree" value="university"> Đại học</label>
+        <label><input type="radio" name="degree" value="college"> Cao đẳng</label>
+        <label><input type="radio" name="degree" value="highschool"> Phổ thông Trung học</label>
+      </div>
+
+      <div class="inline-inputs">
+        <input id="graduateYear" type="text" placeholder="Năm tốt nghiệp">
+        <input id="major" type="text" placeholder="Chuyên ngành">
+      </div>
+
+      <p>Đã có chứng chỉ:</p>
+      <div class="inline-inputs">
+        <input id="ielts" type="text" placeholder="IELTS (tối đa 9.0)">
+        <input id="toefl" type="text" placeholder="TOEFL (tối đa 120)">
+        <input id="toeic" type="text" placeholder="TOEIC (tối đa 990)">
+      </div>
+
+      <input type="text" placeholder="Chuyên ngành khác">
+
+      <label>5. Địa chỉ thường trú (gia đình):</label>
+      <input type="text" placeholder="11/1, Kp. Bình Đường 3, P. Dĩ An, Tp. Hồ Chí Minh">
+
+      <label>6. Địa chỉ liên lạc (nơi đang cư trú):</label>
+      <input type="text" placeholder="11/1, Kp. Bình Đường 3, P. Dĩ An, Tp. Hồ Chí Minh">
+
+      <label>7. Thông tin liên lạc:</label>
+      <div class="inline-inputs">
+        <input type="email" placeholder="Email" required>
+        <input type="tel" placeholder="Điện thoại" required pattern="[0-9]{9,12}">
+      </div>
+
+      <label>8. Đã tìm hiểu ơn gọi giáo phận hoặc dòng tu khác (nếu có):</label>
+      <input type="text">
+
+      <label>Thời gian đã tìm hiểu:</label>
+      <input type="text">
+
+      <label>9. Người giới thiệu tìm hiểu ơn gọi Đa Minh:</label>
+      <input type="text">
+      <label><input type="checkbox"> Tự tìm hiểu</label>
+
+      <label>10. Đăng ký dự thi tại:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="location"> Thỉnh Viện Đa Minh</label>
+        <label><input type="radio" name="location"> Miền Bắc</label>
+        <label><input type="radio" name="location"> Miền Trung</label>
+      </div>
+
+      <p>Ba môn dự thi bắt buộc:</p>
+      <div class="checkbox-group">
+        <label><input type="checkbox" checked disabled> Giáo lý</label>
+        <label><input type="checkbox" checked disabled> Việt Văn</label>
+
+        <label><input type="radio" name="foreignlang" checked> Anh Văn</label>
+        <label><i>Hoặc</i></label>
+        <label><input type="radio" name="foreignlang"> Pháp Văn</label>
+      </div>
+
+      <label>Ngày thi:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="examdate"> 14/06/2026</label>
+        <!-- <label><input type="radio" name="examdate"> 23/06/2025</label> -->
+      </div>
+
+      <label>11. Nguyện vọng là tu sĩ Đa Minh:</label>
+      <div class="radio-group">
+        <label><input type="radio" name="vocation" value="priest"> Linh mục</label>
+        <label><input type="radio" name="vocation" value="brother"> Tu huynh</label>
+      </div>
+
+      <p class="section-title">Thông tin về gia đình và giáo xứ</p>
+
+      <label>1. Tên Thánh, họ và tên cha:</label>
+      <div class="inline-inputs">
+        <input type="text" placeholder="Họ và tên cha">
+        <input type="text" placeholder="Năm sinh">
+      </div>
+      <input type="text" placeholder="Nghề nghiệp">
+
+      <label>2. Tên Thánh, họ và tên mẹ:</label>
+      <div class="inline-inputs">
+        <input type="text" placeholder="Họ và tên mẹ">
+        <input type="text" placeholder="Năm sinh">
+      </div>
+      <input type="text" placeholder="Nghề nghiệp">
+
+      <label>3. Thuộc Giáo xứ:</label>
+      <input type="text">
+
+      <label>Giáo phận:</label>
+      <input type="text">
+
+      <label>4. Linh mục Chánh xứ:</label>
+      <input type="text">
+
+      <button type="submit">Đăng ký</button>
+
+    </form>
+  </div>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
